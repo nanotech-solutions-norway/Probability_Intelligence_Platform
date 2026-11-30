@@ -36,3 +36,7 @@ Rules:
 ## Continuity
 
 Carry the current target, evidence-weighted percentage, completed process, ongoing process, remaining process, and next evidence gate into current status records, transfer packs, continuation prompts, and session-close records.
+
+## Portfolio continuation routing — 30.11.2026
+
+For owner-authorized new and resumed work, retrieve the current approved common procedural continuation guidance through authorized governance sources. Do not expose private source locators or restricted records in this public repository. Verify current owning authority and source revision, reuse verified unchanged context only where permitted, and retrieve relevant changes. Continue eligible internal source work under existing exact authorization without duplicate procedural confirmation. Use focused feature branches, applicable tests and verified readback, and the existing redacted work-ID ledger. Preserve read-only/display-only, execution_allowed=false, compliance_mode=display_only, fail-soft behavior, Phase 16I acceptance, protected hosting/release gates and the existing approved reporting standard. This pointer grants no new provider, customer, production or real-money execution authority and does not change any existing security, approval, reporting or release control. Resolve conflicting instructions within the owning project; do not silently override them or reopen completed work.
